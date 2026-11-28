@@ -533,8 +533,9 @@ textarea:focus-visible {
 }
 
 .typed-text {
-  color: var(--cyan);
+    animation: blink 1s infinite;
 }
+
 
 .cursor-blink {
   animation: blink 0.9s step-end infinite;
